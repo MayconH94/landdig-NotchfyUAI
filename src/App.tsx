@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
 import { Cpu, ClipboardList, Inbox, KanbanSquare, Pipette, Timer } from 'lucide-react'
-import { BrandWordmark, NotchMark } from './components/BrandMark'
+import { BrandWordmark, NotchMark, WindowsIcon } from './components/BrandMark'
 import NotchShowcase from './components/NotchShowcase'
 
 const perguntas = [
@@ -147,14 +147,14 @@ export default function App() {
 
       <main id="topo">
         <div className="container hero">
-          <div className="eyebrow">Para Windows · acesso antecipado</div>
+          <div className="win-badge"><WindowsIcon size={13} /><span>Disponível para Windows · Acesso antecipado</span></div>
           <h1>Tudo do seu PC<span>a uma tecla de distância.</span></h1>
           <p className="sub">Painel do sistema, área de transferência, tarefas, arquivos e um assistente de IA, numa ilha no topo da tela. Passe o mouse ou chame com Alt + Espaço e volte ao que importa.</p>
           <div className="acoes">
             <a href="#acesso" className="btn btn-primario">Quero acesso antecipado →</a>
             <a href="#recursos" className="btn btn-fantasma">Ver os recursos ↓</a>
           </div>
-          <p className="confianca">Feito para Windows · Começa sem chave de API · Sem spam</p>
+          <p className="confianca"><WindowsIcon size={12} /><span>Disponível para Windows · Começa sem chave de API · Sem spam</span></p>
 
           <NotchShowcase />
         </div>
@@ -224,7 +224,7 @@ export default function App() {
               <h2>Mais presença.<br />Menos abas abertas.</h2>
             </div>
             <div className="presenca-lista rev">
-              <div><h3>Nativo no Windows</h3><p>Roda no seu PC, perto de onde você já trabalha. Nada de abrir outro site para conferir o sistema ou pedir ajuda.</p></div>
+              <div><h3><WindowsIcon size={15} className="win-ic" />Nativo no Windows</h3><p>Roda no seu PC, perto de onde você já trabalha. Nada de abrir outro site para conferir o sistema ou pedir ajuda.</p></div>
               <div><h3>Tudo a uma tecla</h3><p>Widgets, tarefas, arquivos e assistente no mesmo lugar, sem trocar de janela.</p></div>
               <div><h3>Do seu jeito</h3><p>Seis temas visuais e widgets que você liga ou desliga. A ilha tem a sua cara.</p></div>
             </div>
@@ -259,7 +259,8 @@ export default function App() {
       <footer>
         <div className="container">
           <span className="rodape-marca"><NotchMark size={22} /><BrandWordmark /></span>
-          <span>© 2026 NotchFyuAi. Todos os direitos reservados. · Feito para Windows</span>
+          <span>© 2026 NotchFyuAi. Todos os direitos reservados.</span>
+          <span className="rodape-win"><WindowsIcon size={12} />Disponível para Windows</span>
         </div>
       </footer>
     </>

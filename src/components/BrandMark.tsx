@@ -18,6 +18,18 @@ export function NotchMark({ size = 28, className }: { size?: number; className?:
   )
 }
 
+// Símbolo do Windows: 4 quadrados 2×2, na cor do texto atual (currentColor).
+export function WindowsIcon({ size = 14, className }: { size?: number; className?: string }) {
+  return (
+    <svg className={className} width={size} height={size} viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+      <rect x="1" y="1" width="6.5" height="6.5" rx="0.8" fill="currentColor" />
+      <rect x="8.5" y="1" width="6.5" height="6.5" rx="0.8" fill="currentColor" />
+      <rect x="1" y="8.5" width="6.5" height="6.5" rx="0.8" fill="currentColor" />
+      <rect x="8.5" y="8.5" width="6.5" height="6.5" rx="0.8" fill="currentColor" />
+    </svg>
+  )
+}
+
 // Triângulo de queijo que substitui a letra "A" do wordmark: altura = altura de maiúscula (0.72em).
 function CheeseA() {
   return (
